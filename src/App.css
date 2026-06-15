@@ -1,0 +1,48 @@
+body{
+  background-image:url("./assets/sunny1.png");
+  background-size: cover;
+  background-attachment: fixed;
+  min-height: 100vh;
+  margin: 0;
+  pad: 0;
+  background-position: center;
+}
+p{
+ background-color: rgb(99, 164, 211,0.5);
+ border-radius: 10px;
+ width: 350px;
+ height: 60px;
+ align-content:center;
+ box-shadow: 5px 10px 5px rgb(55, 147, 183)1;
+ font-size: 30px;
+}
+
+input{
+width: 350px;
+height: 60px;
+background-color: rgb(94, 165, 215,0.5);
+
+align-content:center;
+box-shadow: 5px 10px 5px grey;
+border-radius: 10px;
+margin-left: 100px;
+margin-bottom: 0px;
+font-size: 30px;
+color: blue;
+}
+button{
+  width: 90px ;
+  height: 60px;
+  border-radius: 10px;
+  border: none;
+  margin: 100px;
+  background-color: rgb(195, 156, 92);
+  color: aliceblue;
+
+}
+button:hover{
+  transform: scale(1.1);
+}
+img{
+  width: 40px;
+}
